@@ -37,9 +37,13 @@ Planungs- und Recherchephase
   - Zugänglichkeit / Barrierefreiheit
     - haben die Leute die Geräte? Muss man die ausgeben oder hat man Ersatzgeräte etc... 
     - Möglichkeiten das Handy zu laden
+- Datensicherheit / Datenhygene
+  - welche Daten werden gesammelt?
+  - müssen die persistiert / nach der Show gelöscht werden?
+  - sind persönliche oder sonstwie kritische Daten dabei?
+
 
 #### Dramaturgie
-
 
 
 ### Dabei
