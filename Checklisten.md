@@ -1,5 +1,3 @@
-## Checklisten: 
-
 ###  Technik  
     *   Publikumsinteraktion / Human-Machine-Interaction/Kollaboration  
         
