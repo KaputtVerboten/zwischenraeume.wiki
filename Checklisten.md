@@ -1,4 +1,4 @@
-###  Technik  
+### Technik  
     *   Publikumsinteraktion / Human-Machine-Interaction/Kollaboration  
         
     *   Technik / Modularisierung / Network / IOT  
@@ -15,7 +15,7 @@
         
     *   Zeitplanung / Prototyping / Proben / Wartung  
         
-###   Dramaturgie
+### Dramaturgie
     *   Barrierefreiheit
     *   Immersion (Onboarding)  
         
@@ -28,7 +28,7 @@
         
     *     
         
-###  Dokumentation  
+### Dokumentation  
     *   Hardware (Schaltpläne, Teileliste, Fotos, Pläne)  
         
     *   Software (Backups der Software (Bibliotheken) in der benutzten Version)
